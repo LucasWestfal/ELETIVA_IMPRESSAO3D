@@ -3,26 +3,25 @@
 Materiais da disciplina eletiva de Modelagem 3D e Manufatura Aditiva para Automação e IoT, ofertada em no semestre 2/2026 na FGV EMAp.
 -->
 
-*Não nos veremos nessa sexta 19/11!* 
+*Tudo o que é bom chega ao fim, mas a jornada são os verdadeiros amigos que fazemos pelo caminho - ou algo assim* 
 
-Mas ainda podemos continuar trabalhando; interessados devem entrar em contato.
+Cheque o formulário de entrega do projeto da A2 abaixo!
 
 # Avisos
 
-## Acesso às impressoras:
-*Horários disponibilizados fora de aula para uso de impressoras:* Quarta-feira 14h-18h, Sexta-feira 10h-16h; sujeito a alterações. Me mande mensagem para saber que virás e o pessoal do lab se organizar!
-Esses horários são flexíveis e vou tentar arranjar mais horários; se ficar ruim pra você, conversa comigo!
+## Acesso às impressoras pós termino de disciplina:
+Tratar com seu instrutor, podemos combinar.
 
 ## Sobre projetos:
+Como discutimos presencialmente, os projetos da A2 podem ser entregues apenas virtualmente. Mande [neste formulário](https://docs.google.com/forms/d/e/1FAIpQLScfsPA2jljW5YEM-Cuj5b0QaSraUAR8n7gDkvIYfJ5guyvVuQ/viewform?usp=publish-editor). O prazo limite é 03/12, 23h59.
 
-- Detalhamento dos projetos da A2 está agora disponível na pasta "Listas".
-- Não hesite em buscar ajuda por Wpp!
+Teremos avaliação substitutiva não presencial. Se você não ficou de AS e quer melhorar nota, entre em contato!
 
-## Tá agarrado?
+Dúvidas? Contatem seu instrutor via WPP a qualquer momento.
 
-- Dê uma olhada na pasta Material suplementar para encontrar instruções sobre uso das impressoras e tutoriais de modelagem 3D! 
 
-- Como teremos muitos feriados, concentraremos tempo em sala para trabalhar em coisas que vocês não têm acesso pela internet. Para detalhes de Slicing, não deixe de estudar por fora para conseguir tirar o máximo das impressoras em seus projetos!
+## Links úteis
 
-- O software principal que utilizaremos para gerar os gcodes para as impressões será o [OrcaSlicer](https://www.orcaslicer.com/download/). Caso não consiga levar notebook para aulas, esse slicer simplificado que roda no navegador funciona bem: [slicer](https://www.printables.com/slice).
+- O software principal que utilizamos para gerar os gcodes para as impressões é o [OrcaSlicer](https://www.orcaslicer.com/download/)
+- Esse slicer simplificado que roda no navegador funciona bem: [slicer](https://www.printables.com/slice).
 
