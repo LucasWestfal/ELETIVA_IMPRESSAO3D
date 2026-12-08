@@ -12,8 +12,8 @@ Pessoas que ficaram de AS, vocês tem até dia 16 23h59 para completar uma das t
 Envie sua AS [neste formulário](https://docs.google.com/forms/d/e/1FAIpQLSct6G8k-nd--JVUmGPNcjKk4Acq5xBorTsUhuk5CPzAA7PTxw/viewform?usp=publish-editor).
 
 Para a AS, escolha entre: 
-- (I) entregar o projeto da A2 que você encontra [aqui](https://github.com/LucasWestfal/ELETIVA_IMPRESSAO3D/tree/main/Listas). Essa entrega **pode ser em grupo**!
-- (II) as listas 2 e 3, disponíveis [aqui](https://github.com/LucasWestfal/ELETIVA_IMPRESSAO3D/blob/main/Listas/Projetos_pos_A1.pdf). Essa entrega é **individual**!
+- (I) entregar o projeto da A2 que você encontra [aqui](https://github.com/LucasWestfal/ELETIVA_IMPRESSAO3D/blob/main/Listas/Projetos_pos_A1.pdf). Essa entrega **pode ser em grupo**!
+- (II) as listas 2 e 3, disponíveis [aqui](https://github.com/LucasWestfal/ELETIVA_IMPRESSAO3D/blob/main/Listas). Essa entrega é **individual**!
 
 Seja qual for sua escolha de entrega para a AS, não deixe de postar no formulário! Estou disponível para tirar dúvidas via WPP.
 
