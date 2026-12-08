@@ -5,7 +5,9 @@ Materiais da disciplina eletiva de Modelagem 3D e Manufatura Aditiva para Automa
 
 *Tudo o que é bom chega ao fim, mas a jornada são os verdadeiros amigos que fazemos pelo caminho - ou algo assim* 
 
-Pessoas que ficaram de AS, vocês tem até dia 16 23h59 para completar uma das tarefas de AS! Recomendo não atrasar, esse prazo de entrega já está extendido ao máximo.
+Pessoas que ficaram de AS, vocês tem até dia 16 23h59 para completar uma das tarefas de AS! Recomendo não atrasar, esse prazo de entrega já está extendido ao máximo. 
+
+Se você não ficou de AS e quer melhorar nota, entre em contato!
 
 # Entrega da AS
 
@@ -24,8 +26,6 @@ Tratar com seu instrutor, podemos combinar.
 
 ## Sobre projetos:
 Como discutimos presencialmente, os projetos da A2 podem ser entregues apenas virtualmente. Mande . O prazo limite é 03/12, 23h59.
-
-Teremos avaliação substitutiva não presencial. Se você não ficou de AS e quer melhorar nota, entre em contato!
 
 Dúvidas? Contatem seu instrutor via WPP a qualquer momento.
 
